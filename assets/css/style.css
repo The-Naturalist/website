@@ -67,7 +67,7 @@ img{display:block;max-width:100%}
 .btn-line:hover{border-color:var(--accent)}
 .top .btn{min-height:42px;padding:0 16px;font-size:.92rem}
 .menu-btn{display:none;margin-left:auto;background:none;border:0;color:var(--on-moss);width:44px;height:44px;border-radius:var(--radius);cursor:pointer}
-@media (max-width:980px){
+@media (max-width:1150px){
   .menu-btn{display:inline-flex;align-items:center;justify-content:center}
   .top .wrap{flex-wrap:wrap}
   .nav{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;margin:0;padding-bottom:16px}
@@ -77,7 +77,7 @@ img{display:block;max-width:100%}
   .top > .wrap > .btn-accent{display:none}
   .nav .btn-accent{display:inline-flex;margin-top:12px;border-bottom:0;border-radius:999px;color:var(--on-accent)}
 }
-@media (min-width:981px){.nav .btn-accent{display:none}}
+@media (min-width:1151px){.nav .btn-accent{display:none}}
 
 /* Photo frames: tinted ground shows until the photo loads */
 .frame{position:relative;overflow:hidden;background:var(--ph-a);max-width:100%}
@@ -439,7 +439,7 @@ footer a:hover{color:var(--on-moss)}
 .lang-switch a:hover{color:var(--on-moss);background:rgba(255,255,255,.06)}
 .lang-switch a[aria-current]{background:var(--accent);color:var(--on-accent);font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .lang-switch span{display:none}
-@media (max-width:980px){.top .wrap{column-gap:8px}.lang-switch{margin-left:auto}.top .menu-btn{margin-left:0;order:2}}
+@media (max-width:1150px){.top .wrap{column-gap:8px}.lang-switch{margin-left:auto}.top .menu-btn{margin-left:0;order:2}}
 @media (max-width:480px){.lang-switch{font-size:.8rem}.lang-switch a{min-width:34px;min-height:30px;padding:0 8px}}
 @media (max-width:374px){.brand img{height:30px}.top .wrap{column-gap:4px}.lang-switch a{min-width:30px;padding:0 6px}}
 :lang(zh){--display:"Bricolage Grotesque","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,sans-serif;--body:"Source Serif 4","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
@@ -485,3 +485,6 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .note a.frame{display:block}
 .note h3 a{color:inherit;text-decoration:none}
 .note h3 a:hover{text-decoration:underline}
+
+/* Eight menu links: keep each label on one line */
+@media (min-width:1151px){.top .wrap{gap:14px}.nav{gap:0}.nav a{padding:10px 8px;white-space:nowrap}.top .btn{white-space:nowrap}.brand{flex:none}}
