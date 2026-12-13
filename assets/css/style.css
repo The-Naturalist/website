@@ -130,7 +130,7 @@ img{display:block;max-width:100%}
 
 /* Roles strip */
 .roles{border-bottom:1px solid var(--line);background:var(--surface)}
-.roles ul{list-style:none;margin:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-block:22px}
+.roles ul{list-style:none;margin-block:0;margin-inline:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 72px;padding-block:22px}
 .roles li{display:flex;align-items:center;gap:10px;color:var(--muted)}
 .roles li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
 
