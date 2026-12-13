@@ -476,3 +476,9 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .faq details{border-bottom:1px dashed var(--line);padding:12px 0}
 .faq summary{cursor:pointer;font-weight:600}
 .faq details p{margin-top:8px}
+
+/* Field notes: a lone notebook entry fills the row, and story text matches its photo's width */
+.notes > .note:only-child{grid-column:1/-1;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto;gap:48px;align-items:center}
+@media (max-width:800px){.notes > .note:only-child{grid-template-columns:minmax(0,1fr);gap:20px}}
+.fn-feed .article .prose{max-width:none}
+.fn-feed .article .prose p{font-size:1.15rem}
