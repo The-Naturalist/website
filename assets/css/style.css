@@ -482,3 +482,6 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 @media (max-width:800px){.notes > .note:only-child{grid-template-columns:minmax(0,1fr);gap:20px}}
 .fn-feed .article .prose{max-width:none}
 .fn-feed .article .prose p{font-size:1.15rem}
+.note a.frame{display:block}
+.note h3 a{color:inherit;text-decoration:none}
+.note h3 a:hover{text-decoration:underline}
