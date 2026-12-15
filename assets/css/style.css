@@ -488,3 +488,18 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 
 /* Eight menu links: keep each label on one line */
 @media (min-width:1151px){.top .wrap{gap:14px}.nav{gap:0}.nav a{padding:10px 8px;white-space:nowrap}.top .btn{white-space:nowrap}.brand{flex:none}}
+
+/* Sunday Forest School links (home strip, workshops card) */
+.fs-strip{background:var(--surface);border-bottom:1px solid var(--line)}
+.fs-strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-block:22px}
+.fs-strip .tag{color:var(--accent-ink);display:block;margin-bottom:4px}
+.fs-strip p{font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.3}
+.fs-strip p span{font-family:var(--body);font-weight:400;color:var(--muted);font-size:1rem}
+.fs-promo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:calc(var(--radius) * 2);overflow:hidden;margin-bottom:56px}
+.fs-promo .frame{aspect-ratio:4/3;height:100%}
+.fs-promo .body{padding:32px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.fs-promo .tag{color:var(--accent-ink)}
+.fs-promo h3{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800}
+.fs-promo .si{font-family:"Noto Sans Sinhala",system-ui,sans-serif;color:var(--muted)}
+.fs-promo .actions{margin-top:8px}
+@media (max-width:760px){.fs-promo{grid-template-columns:minmax(0,1fr)}.fs-promo .body{padding:22px}.fs-strip .btn{width:100%}.fs-promo .btn{width:100%}}
