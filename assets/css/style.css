@@ -498,3 +498,15 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .fs-promo .si{font-family:"Noto Sans Sinhala",system-ui,sans-serif;color:var(--muted)}
 .fs-promo .actions{margin-top:8px}
 @media (max-width:760px){.fs-promo{grid-template-columns:minmax(0,1fr)}.fs-promo .body{padding:22px}.fs-promo .btn{width:100%}}
+
+/* Private Colombo tour pages */
+.tc-price{margin-top:14px;font-family:var(--display);font-size:1.05rem;color:var(--muted)}
+.tc-price strong{color:var(--ink);font-size:1.7rem;font-weight:800;margin-right:4px}
+.tc-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tc-steps li{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:22px}
+.tc-steps .n{color:var(--accent-ink);display:block;margin-bottom:10px}
+.tc-steps h3{font-size:1.2rem;font-weight:700;margin-bottom:6px}
+.tc-steps p{color:var(--muted)}
+.tours.tc-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:980px){.tc-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.tc-steps,.tours.tc-two{grid-template-columns:minmax(0,1fr)}.page-hero .actions .btn{width:100%;justify-content:center}}
