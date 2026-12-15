@@ -515,3 +515,4 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .tour .meta span.price-pill,.price-pill{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:.95rem;letter-spacing:.02em;padding:6px 14px;border-radius:999px;white-space:nowrap}
 .tour .meta{align-items:center}
 .tc-price strong{display:inline-block;background:var(--accent);color:var(--on-accent);padding:4px 16px;border-radius:999px}
+.page-hero .tc-price{color:var(--on-moss-muted)}
