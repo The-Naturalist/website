@@ -512,6 +512,6 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 @media (max-width:620px){.tc-steps,.tours.tc-two{grid-template-columns:minmax(0,1fr)}.page-hero .actions .btn{width:100%;justify-content:center}}
 
 /* Price shown as a gold pill */
-.tour .meta span.price-pill,.price-pill{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:800;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.tour .meta span.price-pill,.price-pill{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:.95rem;letter-spacing:.02em;padding:6px 14px;border-radius:999px;white-space:nowrap}
 .tour .meta{align-items:center}
 .tc-price strong{display:inline-block;background:var(--accent);color:var(--on-accent);padding:4px 16px;border-radius:999px}
