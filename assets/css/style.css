@@ -67,7 +67,7 @@ img{display:block;max-width:100%;height:auto}
 .btn-line:hover{border-color:var(--accent)}
 .top .btn{min-height:42px;padding:0 16px;font-size:.92rem}
 .menu-btn{display:none;margin-left:auto;background:none;border:0;color:var(--on-moss);width:44px;height:44px;border-radius:var(--radius);cursor:pointer}
-@media (max-width:1150px){
+@media (max-width:1220px){
   .menu-btn{display:inline-flex;align-items:center;justify-content:center}
   .top .wrap{flex-wrap:wrap}
   .nav{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;margin:0;padding-bottom:16px}
@@ -77,7 +77,7 @@ img{display:block;max-width:100%;height:auto}
   .top > .wrap > .btn-accent{display:none}
   .nav .btn-accent{display:inline-flex;margin-top:12px;border-bottom:0;border-radius:999px;color:var(--on-accent)}
 }
-@media (min-width:1151px){.nav .btn-accent{display:none}}
+@media (min-width:1221px){.nav .btn-accent{display:none}}
 
 /* Photo frames: tinted ground shows until the photo loads */
 .frame{position:relative;overflow:hidden;background:var(--ph-a);max-width:100%}
@@ -439,7 +439,7 @@ footer a:hover{color:var(--on-moss)}
 .lang-switch a:hover{color:var(--on-moss);background:rgba(255,255,255,.06)}
 .lang-switch a[aria-current]{background:var(--accent);color:var(--on-accent);font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 .lang-switch span{display:none}
-@media (max-width:1150px){.top .wrap{column-gap:8px}.lang-switch{margin-left:auto}.top .menu-btn{margin-left:0;order:2}}
+@media (max-width:1220px){.top .wrap{column-gap:8px}.lang-switch{margin-left:auto}.top .menu-btn{margin-left:0;order:2}}
 @media (max-width:480px){.lang-switch{font-size:.8rem}.lang-switch a{min-width:34px;min-height:30px;padding:0 8px}}
 @media (max-width:374px){.brand img{height:30px}.top .wrap{column-gap:4px}.lang-switch a{min-width:30px;padding:0 6px}}
 :lang(zh){--display:"Bricolage Grotesque","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",system-ui,sans-serif;--body:"Source Serif 4","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
@@ -486,8 +486,8 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .note h3 a{color:inherit;text-decoration:none}
 .note h3 a:hover{text-decoration:underline}
 
-/* Eight menu links: keep each label on one line */
-@media (min-width:1151px){.top .wrap{gap:14px}.nav{gap:0}.nav a{padding:10px 8px;white-space:nowrap}.top .btn{white-space:nowrap}.brand{flex:none}}
+/* Nine menu links: keep each label on one line */
+@media (min-width:1221px){.top .wrap{gap:10px}.nav{gap:0}.nav a{padding:10px 6px;white-space:nowrap}.top .btn{white-space:nowrap}.brand{flex:none}}
 
 /* Sunday Forest School link (workshops card) */
 .fs-promo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:calc(var(--radius) * 2);overflow:hidden;margin-bottom:56px}
@@ -498,3 +498,21 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .fs-promo .si{font-family:"Noto Sans Sinhala",system-ui,sans-serif;color:var(--muted)}
 .fs-promo .actions{margin-top:8px}
 @media (max-width:760px){.fs-promo{grid-template-columns:minmax(0,1fr)}.fs-promo .body{padding:22px}.fs-promo .btn{width:100%}}
+
+/* Private Colombo tour pages */
+.tc-price{margin-top:14px;font-family:var(--display);font-size:1.05rem;color:var(--muted)}
+.tc-price strong{color:var(--ink);font-size:1.7rem;font-weight:800;margin-right:4px}
+.tc-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tc-steps li{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:22px}
+.tc-steps .n{color:var(--accent-ink);display:block;margin-bottom:10px}
+.tc-steps h3{font-size:1.2rem;font-weight:700;margin-bottom:6px}
+.tc-steps p{color:var(--muted)}
+.tours.tc-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:980px){.tc-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.tc-steps,.tours.tc-two{grid-template-columns:minmax(0,1fr)}.page-hero .actions .btn{width:100%;justify-content:center}}
+
+/* Price shown as a gold pill */
+.tour .meta span.price-pill,.price-pill{display:inline-block;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:.95rem;letter-spacing:.02em;padding:6px 14px;border-radius:999px;white-space:nowrap}
+.tour .meta{align-items:center}
+.tc-price strong{display:inline-block;background:var(--accent);color:var(--on-accent);padding:4px 16px;border-radius:999px}
+.page-hero .tc-price{color:var(--on-moss-muted)}
