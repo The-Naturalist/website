@@ -277,7 +277,7 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(
 @media (max-width:860px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:480px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
 footer .brand{color:var(--on-moss);margin-bottom:12px}
-footer h4{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--on-moss);margin:0 0 14px;font-weight:500}
+footer .foot-h{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--on-moss);margin:0 0 14px;font-weight:500}
 footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 footer a{text-decoration:none}
 footer a:hover{color:var(--on-moss)}
@@ -516,3 +516,14 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 .tour .meta{align-items:center}
 .tc-price strong{display:inline-block;background:var(--accent);color:var(--on-accent);padding:4px 16px;border-radius:999px}
 .page-hero .tc-price{color:var(--on-moss-muted)}
+
+/* SEO pass */
+.h1-kicker{display:block;margin-bottom:16px;font-family:var(--mono);font-size:.82rem;font-weight:500;letter-spacing:.08em;line-height:1.5;text-transform:uppercase}
+.days .day-note{flex-basis:100%;margin:4px 0 0;font-family:var(--body,inherit);font-weight:400;font-size:1rem;line-height:1.5;color:var(--muted)}
+.prose.wide{max-width:72ch}
+.prose .h-small{font-size:1.5rem}
+.table-scroll{overflow-x:auto;margin-top:32px}
+.compare{width:100%;min-width:760px;border-collapse:collapse;text-align:left;background:var(--surface)}
+.compare th,.compare td{padding:14px 16px;border:1px solid var(--line);vertical-align:top}
+.gal-link{margin:-8px 0 18px}
+.page-hero .lede a{color:var(--accent)}

@@ -150,15 +150,4 @@
       stack.appendChild(wc); stack.appendChild(wf);
     }
   }
-
-  // Pages that don't have the News link in their menu yet get it here.
-  if (nav && !nav.querySelector('a[href$="news.html"]')) {
-    var fn = nav.querySelector('a[href$="field-notes.html"]');
-    if (fn) {
-      var n = document.createElement('a');
-      n.href = fn.getAttribute('href').replace('field-notes.html', 'news.html');
-      n.textContent = L('News', '新闻');
-      fn.after(n);
-    }
-  }
 })();

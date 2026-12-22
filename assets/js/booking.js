@@ -195,8 +195,8 @@ function showDone(b, how) {
   link.href = waText(b);
   if (how === "email") {
     document.getElementById("bkDoneLede").textContent = ZH
-      ? "您的预订申请（" + b.tourShown + "，" + pretty(b.date) + " 出发）已发送。美语会回复到 " + b.email + "，通常在 24 小时内。"
-      : "Your request for " + b.tourLabel + " starting " + pretty(b.date) + " has been sent. Priyanwada will reply to " + b.email + ", usually within 24 hours.";
+      ? "您的预订申请（" + b.tourShown + "，" + pretty(b.date) + " 出发）已发送。美语会回复到 " + b.email + "，并在当天回复。"
+      : "Your request for " + b.tourLabel + " starting " + pretty(b.date) + " has been sent. Priyanwada will reply to " + b.email + " the same day.";
     link.hidden = true;
   } else if (how === "whatsapp") {
     document.getElementById("bkDoneLede").textContent = ZH
