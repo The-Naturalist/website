@@ -519,11 +519,10 @@ html:lang(zh) .lead-cap p:first-child::first-letter{float:none;font-size:inherit
 
 /* SEO pass */
 .h1-kicker{display:block;margin-bottom:16px;font-family:var(--mono);font-size:.82rem;font-weight:500;letter-spacing:.08em;line-height:1.5;text-transform:uppercase}
-.days .day-note{flex-basis:100%;margin:4px 0 0;font-family:var(--body,inherit);font-weight:400;font-size:1rem;line-height:1.5;color:var(--muted)}
 .prose.wide{max-width:72ch}
 .prose .h-small{font-size:1.5rem}
 .table-scroll{overflow-x:auto;margin-top:32px}
-.compare{width:100%;min-width:760px;border-collapse:collapse;text-align:left;background:var(--surface)}
+.compare{width:100%;min-width:520px;border-collapse:collapse;text-align:left;background:var(--surface)}
 .compare th,.compare td{padding:14px 16px;border:1px solid var(--line);vertical-align:top}
 .gal-link{margin:-8px 0 18px}
 .page-hero .lede a{color:var(--accent)}
