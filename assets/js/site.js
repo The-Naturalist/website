@@ -131,7 +131,7 @@
     document.addEventListener('click', function (e) {
       var t = e.target.closest && e.target.closest('[data-wechat]');
       if (!t) return;
-      e.preventDefault(); e.stopPropagation();
+      e.preventDefault(); e.stopImmediatePropagation();
       wc.classList.add('open'); wb.setAttribute('aria-expanded', 'true'); wb.focus({ preventScroll: true });
     });
     document.addEventListener('click', function (e) { if (!wc.contains(e.target)) { wc.classList.remove('open'); wb.setAttribute('aria-expanded', 'false'); } });
